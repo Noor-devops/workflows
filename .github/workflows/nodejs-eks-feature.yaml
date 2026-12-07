@@ -13,4 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: read-version
-        run: echo "reading version"
+        run: |
+          echo "reading version"
+          echo project=${{ inputs.project }}
+          echo component=${{ inputs.component }}

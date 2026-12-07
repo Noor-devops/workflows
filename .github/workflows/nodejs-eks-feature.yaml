@@ -10,7 +10,7 @@ on:
         type: string
 jobs:
   build-nodejs:
-    runs-on: ubuntu_latest
+    runs-on: ubuntu-latest
     steps:
       - name: read-version
         run: echo "reading version"
